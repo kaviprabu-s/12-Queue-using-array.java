@@ -1,0 +1,14 @@
+{
+  "tests": [
+    {
+      "name": "Queue using Array",
+      "setup": "",
+      "run": "javac ArrayQueue.java && java ArrayQueue",
+      "input": "1 1 1 2 1 3 1 4 1 5 1 6 3 2 2 2 2 2 2 4",
+      "output": "1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nEnter the element to insert:\r\nElement is inserted\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nEnter the element to insert:\r\nElement is inserted\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nEnter the element to insert:\r\nElement is inserted\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nEnter the element to insert:\r\nElement is inserted\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nEnter the element to insert:\r\nElement is inserted\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nEnter the element to insert:\r\nQueue is Overflow. Not possible to insert in Full Queue\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nQueue Elements\r\n1\t2\t3\t4\t5\t\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nDeleted Element:1\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nDeleted Element:2\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nDeleted Element:3\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nDeleted Element:4\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nDeleted Element:5\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:\r\nQueue is Underflow. No elements to be deleted in Empty Queue\r\n1.EnQueue\r\n2.DeQueue\r\n3.Display Queue\r\n4.Exit\r\nEnter your choice:",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    }
+  ]
+}
